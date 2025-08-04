@@ -1,0 +1,10 @@
+
+import './App.css';
+import AppStore from './components/AppStore';
+
+function App() {
+  return (
+    <AppStore/>
+  )
+}
+export default App;
